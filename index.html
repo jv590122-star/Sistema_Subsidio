@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
+  <meta name="description" content="Sistema de información y seguimiento para la gestión de subsidios de combustibles.">
+  <title>SIOSC | Gestión de subsidios</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" data-nav="inicio" aria-label="SIOSC, inicio">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>SIOSC</strong><small>Gestión de combustibles</small></span>
+      </a>
+      <div class="workspace-label">PLATAFORMA DE GESTIÓN</div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal"></nav>
+      <div class="sidebar-bottom">
+        <div class="local-status"><span class="status-dot"></span><span><strong>Modo local</strong><small>Datos en este dispositivo</small></span></div>
+        <button class="nav-link" id="clear-data" type="button"><span class="nav-icon">↻</span><span>Restablecer demo</span></button>
+        <div class="user-profile">
+          <div class="avatar">AD</div>
+          <span><strong>Administrador</strong><small>Gestión institucional</small></span>
+          <span class="profile-more">···</span>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebar-scrim"></div>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button mobile-menu" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+          <div class="breadcrumb"><span>SIOSC</span><span class="crumb-slash">/</span><strong id="breadcrumb-current">Resumen</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <span class="today-label" id="today-label"></span>
+          <button class="icon-button notification-button" type="button" data-nav="irregularidades" aria-label="Ver alertas">♧<i></i></button>
+          <div class="top-avatar">AD</div>
+        </div>
+      </header>
+      <section class="page-container" id="page-container" aria-live="polite"></section>
+      <footer class="app-footer"><span>SIOSC · Sistema de información y seguimiento</span><span>Prototipo estático · almacenamiento local</span></footer>
+    </main>
+  </div>
+  <div class="modal-root" id="modal-root"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
